@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../project_25.srcs/sources_1/new/duty_cycle_compute.v" \
+"../../../../project_25.srcs/sources_1/new/phase_detector.v" \
+"../../../../project_25.srcs/sources_1/new/phase_system_top.v" \
+"../../../../project_25.srcs/sources_1/new/synchronizer.v" \
+"../../../../project_25.srcs/sim_1/new/tb_phase_system.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
